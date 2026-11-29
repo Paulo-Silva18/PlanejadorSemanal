@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739051976814",
+    "project_id": "planejador-b7421",
+    "storage_bucket": "planejador-b7421.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739051976814:android:32a1abf0d04d07fb9b0e7f",
+        "android_client_info": {
+          "package_name": "br.edu.iftm.planejador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1u1owNmJKxMC4KYB08DTuggAZlIUbbwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
