@@ -7,7 +7,7 @@ Aplicativo Android (Kotlin + Jetpack Compose) para planejar a rotina semanal —
 
 | Recurso | Link |
 |---|---|
-| Protótipo no Figma | _COLE AQUI O LINK PÚBLICO (Anyone with the link can view)_ |
+| Protótipo no Figma | https://www.figma.com/design/CBjcBEmvIHeVuBXvIl3xeY/Untitled?node-id=0-1&t=8ftafwoIZm7KjPnd-1 |
 | Vídeo demonstrativo | https://youtu.be/HGWy12GAH1Q |
 
 ## Funcionalidades
